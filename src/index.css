@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #20243a;
+  background: #f3f5fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --ink: #20243a;
+  --muted: #7c8297;
+  --purple: #6c5ce7;
+  --purple-deep: #5141c8;
+  --line: #e8e9f1;
+  --surface: rgba(255, 255, 255, .94);
+  --shadow: 0 28px 90px rgba(34, 38, 78, .12);
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; min-height: 100%; }
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 7% 4%, rgba(122, 104, 244, .18), transparent 32rem),
+    radial-gradient(ellipse at 95% 19%, rgba(63, 204, 180, .13), transparent 29rem),
+    radial-gradient(ellipse at 48% 100%, rgba(188, 177, 255, .12), transparent 34rem),
+    #f5f6fb;
+}
+button, input, textarea, select { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 3px solid rgba(108, 92, 231, .34);
+  outline-offset: 3px;
+}
+::selection { color: #fff; background: var(--purple); }
